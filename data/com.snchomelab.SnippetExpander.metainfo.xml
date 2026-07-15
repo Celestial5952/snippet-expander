@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.snchomelab.SnippetExpander</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Snippet Expander</name>
+  <summary>System-wide text expander</summary>
+  <description>
+    <p>
+      Snippet Expander replaces short triggers with longer snippets as you type,
+      in any application — inspired by Beeftext. Organise combos into groups, use
+      variables like the current date, time, clipboard and cursor position, and
+      pause expansion from the tray at any time.
+    </p>
+    <p>Works on both X11 (XTEST) and Wayland (evdev/uinput).</p>
+  </description>
+  <launchable type="desktop-id">com.snchomelab.SnippetExpander.desktop</launchable>
+  <categories>
+    <category>Utility</category>
+  </categories>
+  <keywords>
+    <keyword>text</keyword>
+    <keyword>expand</keyword>
+    <keyword>snippet</keyword>
+    <keyword>abbreviation</keyword>
+  </keywords>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-07-14"/>
+  </releases>
+</component>

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Snippet Expander
+GenericName=Text Expander
+Comment=System-wide text replacement (Beeftext-style)
+Icon=com.snchomelab.SnippetExpander
+Exec=snippet-expander
+Terminal=false
+Categories=Utility;GTK;
+Keywords=text;expand;snippet;replace;abbreviation;autotext;
+StartupNotify=true
+X-GNOME-UsesNotifications=true

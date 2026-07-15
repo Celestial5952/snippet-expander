@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#62a0ea"/>
+      <stop offset="1" stop-color="#3584e4"/>
+    </linearGradient>
+  </defs>
+  <!-- rounded app-icon plate -->
+  <rect x="12" y="16" width="104" height="96" rx="18" fill="url(#bg)"/>
+  <rect x="12" y="16" width="104" height="96" rx="18" fill="none" stroke="#1a5fb4" stroke-opacity="0.35" stroke-width="2"/>
+
+  <!-- trigger "chip" (the short keyword you type) -->
+  <rect x="26" y="46" width="34" height="24" rx="6" fill="#ffffff"/>
+  <text x="43" y="64" font-family="monospace" font-size="18" font-weight="bold"
+        text-anchor="middle" fill="#3584e4">;a</text>
+
+  <!-- expansion arrow -->
+  <path d="M64 58 h16" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M76 51 l9 7 -9 7" fill="none" stroke="#ffffff" stroke-width="5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- expanded text lines (the long snippet you get) -->
+  <g stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.95">
+    <path d="M30 84 h68"/>
+    <path d="M30 96 h54"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build artifacts (regenerate with scripts/build-deb.sh)
+build/
+dist/
+
+# Editor / OS
+*.swp
+.DS_Store
